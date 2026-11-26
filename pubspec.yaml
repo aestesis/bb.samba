@@ -11,10 +11,10 @@ dependencies:
     sdk: flutter
 
   collection: any
-
+  material_ui: any
   permission_handler: any
 
-  bonsoir: 6.1.0
+  bonsoir: any
     
   mime_type: any
 
