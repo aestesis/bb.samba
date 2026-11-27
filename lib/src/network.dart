@@ -105,7 +105,7 @@ class SambaService {
   });
   static SambaService fromBonsoir(BonsoirService service) => SambaService(
     name: service.name,
-    hostname: service.host ?? '', // service.hostname ?? '',
+    hostname: service.hostname ?? '',
     addresses: [], //service.hostAddresses,
     port: service.port,
   );
